@@ -108,3 +108,11 @@ name, background, layout, volume icon and user guide are MacKiev's. It needs abo
 - Help Viewer is gone from macOS 27 (Tips shows these help books blank), so
   there Help menus, help buttons and What's New? open the help pages in your
   web browser instead.
+
+
+---
+
+## Contact
+
+- Email: quatricsoftware@gmail.com
+- Discord: https://discord.gg/GDsUqK498S
