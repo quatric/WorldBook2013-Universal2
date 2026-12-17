@@ -7,6 +7,7 @@ replacement of a file on the template); "name=x,y" places an icon. Positions
 are icon centres in window points, as Finder stores them (Iloc). Every other
 record (window bounds, view options, background picture) is kept as it is.
 """
+
 import sys
 
 import ds_store.store
