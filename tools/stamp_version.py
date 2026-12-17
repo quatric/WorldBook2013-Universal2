@@ -9,6 +9,7 @@ repeats it ("17.0.0 (720), (c) 2013 ..." becomes "17.0.0-U2B (720), ...").
 CFBundleVersion stays as it is: it is a build number that updaters compare.
 Plists already stamped are left alone.
 """
+
 import os
 import plistlib
 import sys
